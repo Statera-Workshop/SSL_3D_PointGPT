@@ -1,0 +1,17 @@
+{
+ "name": "pt4_pointgpt",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight reference",
+ "metric": "linear probe balanced accuracy (5 KITTI object classes)",
+ "value": 0.9178,
+ "chance": 0.8999,
+ "first10_loss": 2.36886,
+ "last10_loss": 0.18456,
+ "gpu_h": 0.603,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 13:54",
+ "notes": "PointGPT-S (Chen et al. 2023): patches in Morton order, causal Transformer with dual masking (70 % of the preceding patches hidden at random), next patch predicted (Chamfer L2); 40000 steps, batch 128, 7569 train objects; peak VRAM 4.4 GiB; seed 777"
+}
